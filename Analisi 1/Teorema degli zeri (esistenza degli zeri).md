@@ -1,6 +1,6 @@
 ### Enunciato
 Sia $f(x)$ una funzione continua in un intervallo chiuso e limitato $[a,b]$. Se ai due estremi la funzione assume valori di segno opposto, allora esiste **almeno un punto** $x_{0}\in[a,b]$ tale che $f(x_{0})=0$
-#### Dimostrazione\
+#### Dimostrazione
 Usiamo il **metodo di bisezione**.
 Prendiamo il nostro intervallo $[a,b]$ e troviamo il suo punto medio $c= \frac{a+b}{2}$. 
 In questo modo ci troviamo in due possibili stati:
